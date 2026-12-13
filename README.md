@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/Aryan4717/codex/tree/master/0090-subsets-ii) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Aryan4717/codex/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0486-predict-the-winner](https://github.com/Aryan4717/codex/tree/master/0486-predict-the-winner) |
+| [0690-employee-importance](https://github.com/Aryan4717/codex/tree/master/0690-employee-importance) |
 | [0877-stone-game](https://github.com/Aryan4717/codex/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Aryan4717/codex/tree/master/1140-stone-game-ii) |
 | [1260-shift-2d-grid](https://github.com/Aryan4717/codex/tree/master/1260-shift-2d-grid) |
@@ -87,12 +88,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0690-employee-importance](https://github.com/Aryan4717/codex/tree/master/0690-employee-importance) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Aryan4717/codex/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Aryan4717/codex/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [3310-remove-methods-from-project](https://github.com/Aryan4717/codex/tree/master/3310-remove-methods-from-project) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0690-employee-importance](https://github.com/Aryan4717/codex/tree/master/0690-employee-importance) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Aryan4717/codex/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Aryan4717/codex/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3310-remove-methods-from-project](https://github.com/Aryan4717/codex/tree/master/3310-remove-methods-from-project) |
@@ -203,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0690-employee-importance](https://github.com/Aryan4717/codex/tree/master/0690-employee-importance) |
 | [1331-rank-transform-of-an-array](https://github.com/Aryan4717/codex/tree/master/1331-rank-transform-of-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/Aryan4717/codex/tree/master/1357-apply-discount-every-n-orders) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Aryan4717/codex/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -398,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0690-employee-importance](https://github.com/Aryan4717/codex/tree/master/0690-employee-importance) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Aryan4717/codex/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
